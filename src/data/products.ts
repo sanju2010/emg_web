@@ -106,7 +106,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ మిఠాయిలు",
     "descriptionEn": "Soft and chewy jaggery ariselu generously crusted with toasted white sesame seeds for rich nutty crunch.",
     "descriptionTe": "కమ్మని బెల్లం అరిసెలపై పుష్కలంగా తెల్ల నువ్వులు అద్ది చేసిన ఎంతో రుచికరమైన నువ్వుల అరిసెలు.",
-    "image": "/images/ariselu.jpeg",
+    "image": "/images/nuvvula-ariselu.jpeg",
     "prices": {
       "250g": 169,
       "500g": 319,
@@ -262,7 +262,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ మిఠాయిలు",
     "descriptionEn": "Crispy shell-shaped fried bites made from semolina dough, dipped in fragrant cardamom-infused sugar syrup.",
     "descriptionTe": "బొంబాయి రవ్వతో గుల్లగా చేసిన గవ్వలను యాలకుల చక్కర పాకంలో ముంచి తీసిన కమ్మని మిఠాయి.",
-    "image": "/images/gavvalu.jpeg",
+    "image": "/images/sugar-gavvalu.jpeg",
     "prices": {
       "250g": 129,
       "500g": 239,
@@ -314,7 +314,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పిండివంటలు",
     "descriptionEn": "Savory shell bites tossed in red chili, garlic seasoning, cumin, and curry leaves for a crunchy spicy teatime snack.",
     "descriptionTe": "కారం, వెల్లుల్లి, జీలకర్ర మరియు కరివేపాకు సువాసనతో కరకరలాడే కారపు గవ్వలు.",
-    "image": "/images/gavvalu.jpeg",
+    "image": "/images/karam-gavvalu.jpeg",
     "prices": {
       "250g": 139,
       "500g": 259,
@@ -392,7 +392,7 @@ export const products: Product[] = [
     "categoryNameTe": "చేతితో చేసిన లడ్డూలు",
     "descriptionEn": "Celebrated Andhra classic made from slow-roasted whole black gram (urad dal), rich organic jaggery, and flowing pure desi ghee.",
     "descriptionTe": "దోరగా వేయించిన మినపప్పు, స్వచ్ఛమైన బెల్లం మరియు సువాసనగల దేశీ నెయ్యితో అమ్మ చేతి వంటలా గుండ్రంగా చుట్టిన అమృతపు సున్నుండలు.",
-    "image": "/images/ragi-laddu.jpeg",
+    "image": "/images/sunnundalu.jpeg",
     "prices": {
       "250g": 169,
       "500g": 329,
@@ -522,7 +522,7 @@ export const products: Product[] = [
     "categoryNameTe": "చేతితో చేసిన లడ్డూలు",
     "descriptionEn": "Wholesome crunch of freshly roasted country peanuts paired with Arabian dates, organic jaggery, cashews, and almonds.",
     "descriptionTe": "దోరగా వేయించిన పల్లీలు, ఖర్జూరం, జీడిపప్పు, బాదం మరియు సేంద్రీయ బెల్లంతో చేసిన బలవర్ధకమైన లడ్డూ.",
-    "image": "/images/ragi-laddu.jpeg",
+    "image": "/images/peanut-laddu.jpeg",
     "prices": {
       "250g": 199,
       "500g": 379,
@@ -600,7 +600,7 @@ export const products: Product[] = [
     "categoryNameTe": "రాగి & చిరుధాన్యాల పిండివంటలు",
     "descriptionEn": "Crispy savory spirals made with finger millet flour, butter, and traditional spices, perfect for healthy evening snacking.",
     "descriptionTe": "రాగి పిండి, వెన్న, వాము మరియు జీలకర్రతో చేసిన గుల్లగా కరకరలాడే ఆరోగ్యకరమైన రాగి మురుకులు.",
-    "image": "/images/murukulu.jpeg",
+    "image": "/images/ragi-murukulu.jpeg",
     "prices": {
       "250g": 119,
       "500g": 229,
@@ -697,14 +697,14 @@ export const products: Product[] = [
   },
   {
     "id": "besan-mixture-dry-fruits",
-    "nameEn": "Rich Dry Fruit Mixture",
-    "nameTe": "డ్రై ఫ్రూట్స్ స్పెషల్ మిక్స్చర్",
+    "nameEn": "Besan Bundi Mixture",
+    "nameTe": "శనగపిండి బూందీ మిక్స్చర్",
     "categoryId": "mixtures-sev",
     "categoryNameEn": "Mixtures & Savoury Sev",
     "categoryNameTe": "మిక్స్చర్ & కారప్పూస",
-    "descriptionEn": "A luxurious savoury blend loaded with roasted cashews, whole almonds, golden raisins, fine sev, and crisp curry leaves.",
-    "descriptionTe": "వేయించిన జీడిపప్పు, బాదం, కిస్‌మిస్ మరియు కరకరలాడే సన్న కారప్పూసతో కూడిన రాచరికపు స్పెషల్ మిక్స్చర్.",
-    "image": "/images/south-indian-mixture.jpeg",
+    "descriptionEn": "Crunchy savoury medley of crispy golden besan boondi pearls, roasted peanuts, whole cashews, almonds, golden raisins, and crisp curry leaves.",
+    "descriptionTe": "కరకరలాడే శనగపిండి బూందీ, వేయించిన పల్లీలు, జీడిపప్పు, బాదం, కిస్‌మిస్ మరియు కరివేపాకుతో కూడిన స్పెషల్ బూందీ మిక్స్చర్.",
+    "image": "/images/besan-bundi-mixture.jpeg",
     "prices": {
       "250g": 179,
       "500g": 349,
@@ -756,7 +756,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పిండివంటలు",
     "descriptionEn": "Light, crunchy white murukulu made with fine rice flour, roasted gram powder, cumin seeds, and a touch of butter.",
     "descriptionTe": "మెత్తని బియ్యం పిండి, పుట్నాల పొడి, వెన్న మరియు జీలకర్రతో చేసిన ఎంతో గుల్లగా ఉండే తెల్లటి మురుకులు.",
-    "image": "/images/murukulu.jpeg",
+    "image": "/images/rice-flour-murukulu.jpg",
     "prices": {
       "250g": 119,
       "500g": 229,
@@ -853,14 +853,14 @@ export const products: Product[] = [
   },
   {
     "id": "moringa-karam-podi",
-    "nameEn": "Moringa Leaves Karam Podi (Munagaku Podi)",
+    "nameEn": "Munagaku Podi (Moringa Leaves Karam Podi)",
     "nameTe": "మునగాకు కారం పొడి",
     "categoryId": "karam-podis",
     "categoryNameEn": "Karam Podis & Masalas",
     "categoryNameTe": "కారం పొడులు & మసాలాలు",
     "descriptionEn": "Nutritious and flavorful spice powder made from shade-dried organic drumstick leaves, roasted lentils, garlic, and red chilies.",
     "descriptionTe": "పోషకాలు నిండిన సేంద్రీయ మునగాకు, వేయించిన పప్పులు, వెల్లుల్లి మరియు ఎండుమిర్చితో రోట్లో దంచిన ఆరోగ్యకరమైన కారం పొడి.",
-    "image": "/images/curry-leaves-podi.jpeg",
+    "image": "/images/munagaku-podi.jpeg",
     "prices": {
       "250g": 199,
       "500g": 379,
@@ -879,14 +879,14 @@ export const products: Product[] = [
   },
   {
     "id": "flax-seeds-podi",
-    "nameEn": "Flax Seeds Karam Podi (Avise Ginjala Podi)",
-    "nameTe": "అవిసె గింజల కారం పొడి",
+    "nameEn": "Flax Seeds Powder (Avise Ginjala Karam Podi)",
+    "nameTe": "అవిసె గింజల పొడి (కారం పొడి)",
     "categoryId": "karam-podis",
     "categoryNameEn": "Karam Podis & Masalas",
     "categoryNameTe": "కారం పొడులు & మసాలాలు",
     "descriptionEn": "Rich in Omega-3, this wholesome podi pairs roasted flax seeds with lentils, dry red chilies, and garlic for hot steamed rice and idlis.",
     "descriptionTe": "ఒమేగా-3 పుష్కలంగా ఉండే అవిసె గింజలు, వేయించిన పప్పులు మరియు వెల్లుల్లితో చేసిన బలవర్ధకమైన కారం పొడి.",
-    "image": "/images/karam-podi.jpeg",
+    "image": "/images/flax-seeds-podi.jpeg",
     "prices": {
       "250g": 199,
       "500g": 379,
@@ -931,7 +931,7 @@ export const products: Product[] = [
   },
   {
     "id": "curry-leaves-podi",
-    "nameEn": "Curry Leaves Karam Podi (Karivepaku Podi)",
+    "nameEn": "Curry Leaves Podi (Karivepaku Karam Podi)",
     "nameTe": "సువాసనాభరిత కరివేపాకు కారం పొడి",
     "categoryId": "karam-podis",
     "categoryNameEn": "Karam Podis & Masalas",
@@ -990,7 +990,7 @@ export const products: Product[] = [
     "categoryNameTe": "కారం పొడులు & మసాలాలు",
     "descriptionEn": "Finely crisped bitter gourd slices hand-pounded with roasted peanuts, red chillies, garlic, and jaggery to balance the bitterness deliciously.",
     "descriptionTe": "దోరగా వేయించిన కాకరకాయ ముక్కలు, పల్లీలు, వెల్లుల్లి, బెల్లం మరియు కారంతో చేసిన నోరూరించే కారం పొడి.",
-    "image": "/images/karam-podi.jpeg",
+    "image": "/images/kakarakaya-podi.jpeg",
     "prices": {
       "250g": 179,
       "500g": 339,
@@ -1009,14 +1009,14 @@ export const products: Product[] = [
   },
   {
     "id": "kandi-podi",
-    "nameEn": "Traditional Kandi Podi (Paruppu / Gunpowder Dal)",
+    "nameEn": "Kandi Podi (Traditional Toor Dal Gunpowder)",
     "nameTe": "సాంప్రదాయ కంది పొడి",
     "categoryId": "karam-podis",
     "categoryNameEn": "Karam Podis & Masalas",
     "categoryNameTe": "కారం పొడులు & మసాలాలు",
     "descriptionEn": "The quintessential Andhra meal starter: slow-roasted toor dal, roasted gram, black pepper, cumin, and dry red chilies. Irresistible with hot rice and ghee.",
     "descriptionTe": "దోరగా వేయించిన కందిపప్పు, పుట్నాలు, మిరియాలు, జీలకర్ర మరియు ఎండుమిర్చితో చేసిన అమృతతుల్యమైన కంది పొడి.",
-    "image": "/images/karam-podi.jpeg",
+    "image": "/images/kandi-podi.jpeg",
     "prices": {
       "250g": 149,
       "500g": 279,
@@ -1034,15 +1034,41 @@ export const products: Product[] = [
     "featured": true
   },
   {
+    "id": "velluli-karam",
+    "nameEn": "Velluli Karam (Spicy Garlic Chili Podi)",
+    "nameTe": "ఆంధ్రా స్పెషల్ వెల్లుల్లి కారం పొడి",
+    "categoryId": "karam-podis",
+    "categoryNameEn": "Karam Podis & Masalas",
+    "categoryNameTe": "కారం పొడులు & మసాలాలు",
+    "descriptionEn": "Fiery and aromatic Andhra classic hand-pounded from sun-dried Guntur red chillies, generous roasted country garlic cloves, cumin seeds, and roasted urad dal.",
+    "descriptionTe": "ఎండబెట్టిన గుంటూరు ఎండుమిర్చి, వేయించిన నాటు వెల్లుల్లి రెబ్బలు, జీలకర్ర మరియు మినపప్పుతో రోట్లో దంచిన ఘాటైన అసలైన ఆంధ్రా వెల్లుల్లి కారం.",
+    "image": "/images/velluli-karam.jpeg",
+    "prices": {
+      "250g": 179,
+      "500g": 339,
+      "1kg": 649
+    },
+    "ingredientsEn": "Roasted country garlic cloves, Guntur dry red chillies, cumin seeds, urad dal, tamarind, cold-pressed oil, salt.",
+    "ingredientsTe": "నాటు వెల్లుల్లి రెబ్బలు, గుంటూరు ఎండుమిర్చి, జీలకర్ర, మినపప్పు, చింతపండు, నూనె, ఉప్పు.",
+    "availabilityEn": "Freshly hand-pounded to order.",
+    "availabilityTe": "ఆర్డర్ మేరకు తాజాగా దంచి సిద్ధం చేస్తాము.",
+    "packageSizes": [
+      "250g",
+      "500g",
+      "1kg"
+    ],
+    "featured": true
+  },
+  {
     "id": "sambhar-podi",
-    "nameEn": "Authentic Andhra Sambar Podi",
+    "nameEn": "Sambar Podi (Authentic Andhra Masala)",
     "nameTe": "ఘుమఘుమలాడే సాంబార్ పొడి",
     "categoryId": "karam-podis",
     "categoryNameEn": "Karam Podis & Masalas",
     "categoryNameTe": "కారం పొడులు & మసాలాలు",
     "descriptionEn": "Hand-blended aromatic sambar powder crafted from slow-roasted coriander seeds, fenugreek, lentils, whole turmeric, and Byadgi red chilies.",
     "descriptionTe": "ధనియాలు, మెంతులు, పప్పులు, పసుపు కొమ్ములు మరియు ఎర్రటి మిర్చితో ఘుమఘుమలాడే అసలైన ఇంటి సాంబార్ పొడి.",
-    "image": "/images/karam-podi.jpeg",
+    "image": "/images/sambar-podi.jpeg",
     "prices": {
       "250g": 179,
       "500g": 339,
@@ -1094,7 +1120,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "100% natural ginger garlic paste prepared from freshly peeled desi ginger and garlic with cold-pressed oil and salt. Zero artificial preservatives.",
     "descriptionTe": "ఎటువంటి రసాయనాలు లేకుండా తాజా నాటు అల్లం, వెల్లుల్లి మరియు స్వచ్ఛమైన నూనెతో చేసిన కమ్మని ఇంటి పేస్ట్.",
-    "image": "/images/kitchen-prep.jpeg",
+    "image": "/images/ginger-garlic-paste.jpg",
     "prices": {
       "250g": 99,
       "500g": 179,
@@ -1146,7 +1172,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "Sun-concentrated ripe country tomatoes cooked with tangy tamarind, fragrant mustard tempering, and garlic cloves.",
     "descriptionTe": "ఎర్రటి నాటు టమాటాలు, చింతపండు, కమ్మని ఆవాల పోపు మరియు వెల్లుల్లితో చేసిన అద్భుతమైన నిల్వ పచ్చడి.",
-    "image": "/images/avakaya-pickle.jpeg",
+    "image": "/images/tomato-nilva-pachadi.webp",
     "prices": {
       "250g": 149,
       "500g": 279,
@@ -1172,7 +1198,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "Famous Andhra accompaniment for pesarattu and hot rice, balancing fiery fresh ginger with country jaggery and sour tamarind.",
     "descriptionTe": "పెసరట్టు, అన్నంలోకి మేలైన ఘాటైన తాజా అల్లం, నాటు బెల్లం మరియు చింతపండు సమపాళ్లలో కలిపిన అల్లం పచ్చడి.",
-    "image": "/images/avakaya-pickle.jpeg",
+    "image": "/images/ginger-pickle.jpg",
     "prices": {
       "250g": 179,
       "500g": 339,
@@ -1198,7 +1224,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "Fiery and rustic red ripe chili pickle stone-ground with sour tamarind and garlic. An absolute Andhra classic.",
     "descriptionTe": "తాజా ఎర్రటి పండుమిర్చి, చింతపండు మరియు వెల్లుల్లితో రోట్లో దంచిన ఘాటైన సాంప్రదాయ పండుమిర్చి తొక్కు.",
-    "image": "/images/avakaya-pickle.jpeg",
+    "image": "/images/red-chilli-pickel.avif",
     "prices": {
       "250g": 179,
       "500g": 339,
@@ -1250,7 +1276,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "Nutritious seasonal wild gooseberries preserved in spiced mustard paste and sesame oil, bursting with vitamin C and tart flavor.",
     "descriptionTe": "స్వచ్ఛమైన పెద్ద ఉసిరికాయలతో, ఆవపిండి మరియు నువ్వుల నూనెతో పెట్టిన ఆరోగ్యకరమైన ఉసిరికాయ నిల్వ పచ్చడి.",
-    "image": "/images/avakaya-pickle.jpeg",
+    "image": "/images/amla-pickel.jpg ",
     "prices": {
       "250g": 179,
       "500g": 339,
@@ -1276,7 +1302,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "Tender fresh drumstick batons steeped in a robust mustard-tamarind marinade with aromatic garlic cloves.",
     "descriptionTe": "లేత మునక్కాయ ముక్కలు, చింతపండు, ఆవపిండి మరియు కారంతో చేసిన నోరూరించే ప్రత్యేక మునక్కాయ పచ్చడి.",
-    "image": "/images/avakaya-pickle.jpeg",
+    "image": "/images/munakaya-pickle.jpeg",
     "prices": {
       "250g": 199,
       "500g": 379,
@@ -1302,7 +1328,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "Zesty, sun-cured country lemons salted and seasoned with roasted fenugreek and red chili powder for a gut-friendly tang.",
     "descriptionTe": "బాగా ఊరిన నాటు నిమ్మకాయ ముక్కలు, మెంతిపిండి మరియు కారంతో చేసిన సాంప్రదాయ నిమ్మకాయ ఊరగాయ.",
-    "image": "/images/avakaya-pickle.jpeg",
+    "image": "/images/lemon-pickle.jpg",
     "prices": {
       "250g": 149,
       "500g": 279,
@@ -1328,7 +1354,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "Ready-to-mix concentrated tamarind paste simmered with jaggery, green chilies, mustard, crunchy peanuts, and curry leaves.",
     "descriptionTe": "చిక్కటి చింతపండు గుజ్జు, బెల్లం, పచ్చిమిర్చి, పల్లీలు, ఆవాల పోపుతో చేసిన దేవాలయ ప్రసాదం రుచినిచ్చే పులిహోర గుజ్జు.",
-    "image": "/images/avakaya-pickle.jpeg",
+    "image": "/images/tamarind-pulihora-paste.jpeg",
     "prices": {
       "250g": 199,
       "500g": 379,
@@ -1354,7 +1380,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "Grated tart raw mangoes gently sautéed with green chillies, ginger bits, mustard, hing, and crunchy lentils.",
     "descriptionTe": "తురిమిన పుల్లటి మామిడికాయ, అల్లం ముక్కలు, పచ్చిమిర్చి, పప్పుల పోపుతో చేసిన కమ్మని మామిడికాయ పులిహోర గుజ్జు.",
-    "image": "/images/avakaya-pickle.jpeg",
+    "image": "/images/mango-pulihora-paste.jpeg",
     "prices": {
       "250g": 149,
       "500g": 279,
@@ -1536,7 +1562,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "Succulent cleaned sea prawns crisp-fried and preserved in aromatic garlic, cumin, and fiery red chili masala oil.",
     "descriptionTe": "శుభ్రం చేసిన తాజా రొయ్యలను దోరగా వేయించి, ఘాటైన వెల్లుల్లి, జీలకర్ర మరియు ఎర్రటి కారంతో ఊరబెట్టిన రొయ్యల పచ్చడి.",
-    "image": "/images/chicken-pickle.jpeg",
+    "image": "/images/andhra-prawns-pickle.jpg",
     "prices": {
       "250g": 449,
       "500g": 879,

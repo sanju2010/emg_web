@@ -163,14 +163,6 @@ export const ProductModal: React.FC<ProductModalProps> = ({ product, onClose }) 
               </div>
             )}
 
-            {/* Ingredients & Prep */}
-            {ingredients && (
-              <div className="modal-meta-box">
-                <h4>{t.productModal.ingredientsTitle}</h4>
-                <p>{ingredients}</p>
-              </div>
-            )}
-
             {/* Availability */}
             {availability && (
               <div className="modal-meta-box">
