@@ -1224,7 +1224,7 @@ export const products: Product[] = [
     "categoryNameTe": "సాంప్రదాయ పచ్చళ్ళు & పేస్ట్‌లు",
     "descriptionEn": "Fiery and rustic red ripe chili pickle stone-ground with sour tamarind and garlic. An absolute Andhra classic.",
     "descriptionTe": "తాజా ఎర్రటి పండుమిర్చి, చింతపండు మరియు వెల్లుల్లితో రోట్లో దంచిన ఘాటైన సాంప్రదాయ పండుమిర్చి తొక్కు.",
-    "image": "/images/red-chilli-pickel.avif",
+    "image": "/images/red-chilli-pickel.png",
     "prices": {
       "250g": 179,
       "500g": 339,
