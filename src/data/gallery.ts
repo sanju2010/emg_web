@@ -53,7 +53,7 @@ export const galleryItems: GalleryItem[] = [
     categoryLabelTe: 'మిఠాయిలు',
     descriptionEn: 'Golden brown festival ariselu prepared with freshly harvested rice flour and organic jaggery.',
     descriptionTe: 'కొత్త బియ్యపు పిండి, సేంద్రీయ బెల్లం పాకంతో చేసిన కమ్మని సంక్రాంతి అరిసెలు.',
-    image: '/images/ariselu.jpeg',
+    image: '/images/nuvvula-ariselu.jpeg',
   },
   {
     id: 'g-chekkalu',
