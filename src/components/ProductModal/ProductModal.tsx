@@ -51,7 +51,6 @@ export const ProductModal: React.FC<ProductModalProps> = ({ product, onClose }) 
   const name = language === 'te' ? product.nameTe : product.nameEn
   const categoryName = language === 'te' ? product.categoryNameTe : product.categoryNameEn
   const description = language === 'te' ? product.descriptionTe : product.descriptionEn
-  const ingredients = language === 'te' ? product.ingredientsTe : product.ingredientsEn
   const availability = language === 'te' ? product.availabilityTe : product.availabilityEn
 
   const selectedPrice = product.prices[selectedSize as '250g' | '500g' | '1kg']
