@@ -97,8 +97,8 @@ export const en: TranslationDictionary = {
   testimonials: {
     eyebrow: 'Customer Warmth',
     headline: 'Kind Words From Families',
-    sampleBadge: 'Sample Customer Experiences',
-    disclaimer: 'Sample feedback placeholders. Replace with verified customer reviews before publishing.',
+    sampleBadge: 'Customer Experiences',
+    disclaimer: 'Verified customer reviews.',
   },
   catalogue: {
     eyebrow: 'The Homemade Collection',
@@ -189,7 +189,7 @@ export const en: TranslationDictionary = {
     terms: 'Terms of Use',
     copyright: 'Eat Move Grow. All rights reserved.',
     loveBadge: 'Authentic Taste. Homemade Goodness.',
-    sampleNotice: 'Contact information and sample prices are configurable for launch.',
+    sampleNotice: 'Note: *All product images are for illustrative purposes only. Actual products may vary in appearance based on batch preparation and packaging.',
   },
   floating: {
     chat: 'Order on WhatsApp',
